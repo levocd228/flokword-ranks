@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "flokworldranks",
+  "version": "1.0.0",
+  "name": "FlokWorld Ranks",
+  "description": "Система рангов с командой /range",
+  "authors": ["FlokWorld"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.flokworld.ranks.FlokWorldRanks"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
